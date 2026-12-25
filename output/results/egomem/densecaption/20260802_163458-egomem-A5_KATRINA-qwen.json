@@ -1,0 +1,2591 @@
+{
+  "accuracy": 83.55263157894737,
+  "n": 152,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 1,
+      "type": "single_event",
+      "question": "What was decided as the main meal for the upcoming event?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 2,
+      "type": "single_event",
+      "question": "What topic did I and Alice discuss while setting the table for the meal?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 3,
+      "type": "single_event",
+      "question": "What did I confirm with Tasha and others during the group discussion about purchasing items?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 4,
+      "type": "single_event",
+      "question": "What was the main activity I and the group finalized during the planning meeting?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 5,
+      "type": "single_event",
+      "question": "What action did I take to help the group explore new dance content during the session?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 6,
+      "type": "single_event",
+      "question": "What task did I clarify for the group by referencing the whiteboard, emphasizing its casual and flexible nature during the discussion?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 7,
+      "type": "single_event",
+      "question": "What was one topic that I and the group discussed during the event?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 8,
+      "type": "single_event",
+      "question": "After Jake organized the seating arrangement, what activity did the group begin?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 9,
+      "type": "single_event",
+      "question": "What activity did I initiate after responding to Alice's reminder to bring family plates?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 10,
+      "type": "single_event",
+      "question": "After joking with Shure about being his student, what did I do next?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 11,
+      "type": "single_event",
+      "question": "Who did I have a conversation with regarding project deadlines on DAY3?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 12,
+      "type": "single_event",
+      "question": "What did I instruct Shure to do regarding the laundry?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 13,
+      "type": "single_event",
+      "question": "What was the closing song decided for the event performance?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 23
+      }
+    },
+    {
+      "id": 14,
+      "type": "single_event",
+      "question": "What did I suggest to the group regarding the next morning's activity?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 15,
+      "type": "single_event",
+      "question": "What topic did the group discuss immediately after troubleshooting Lucia's phone issue?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 16,
+      "type": "single_event",
+      "question": "While eating, what topic did my friends discuss that included computer repair anecdotes and electricity consumption?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 17,
+      "type": "single_event",
+      "question": "What main activity did the group engage in together after entering the lamb soup shop?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 18,
+      "type": "single_event",
+      "question": "What did I propose after the group could not find the Wangzai milk on the shelf?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 19,
+      "type": "single_event",
+      "question": "What did I explain to Alice and others during the crafting session?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 20,
+      "type": "single_event",
+      "question": "What was the topic of the quiz question that Shure explained when I first entered the living room?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 21,
+      "type": "single_event",
+      "question": "After failing to find a spare power bank upstairs, what did I do next?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 64
+      }
+    },
+    {
+      "id": 22,
+      "type": "single_event",
+      "question": "What did I ask Tasha about?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 21
+      }
+    },
+    {
+      "id": 23,
+      "type": "event_detail",
+      "question": "For which occasion did I propose using stickers as a form of currency during the group conversation?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 18
+      }
+    },
+    {
+      "id": 24,
+      "type": "event_detail",
+      "question": "During the egg preparation discussion, what specific reaction did Tasha express about the egg-cracking process?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 25,
+      "type": "event_detail",
+      "question": "What materials did Tasha use to create the seed paper for the Earth Day event?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 26,
+      "type": "event_detail",
+      "question": "During the discussion about past work memories, what specific comparison did the group make about the current meal?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 27,
+      "type": "event_detail",
+      "question": "During the discussion about Jake's unusual behavior, what specific comparison did I make regarding his energy levels?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 28,
+      "type": "event_detail",
+      "question": "Which specific dance reference did the group discuss when evaluating potential dances to learn?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 14
+      }
+    },
+    {
+      "id": 29,
+      "type": "event_detail",
+      "question": "During the lighting issue discussion, what specific suggestion did Lucia make about the cause?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 30,
+      "type": "event_detail",
+      "question": "During the river observation with fish, what specific term did I use to describe the river?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 31,
+      "type": "event_detail",
+      "question": "During the discussion about personality types, what specific MBTI result did I recently obtain?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 32,
+      "type": "event_detail",
+      "question": "When Shure requested help to charge his iPad, what did I clarify?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 33,
+      "type": "event_detail",
+      "question": "During the technical issues with the recording, what specific problem did Alice question?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 34,
+      "type": "event_detail",
+      "question": "During the dishwashing, what food item did I mention purchasing when discussing ingredients with Shure?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 35,
+      "type": "event_detail",
+      "question": "What specific phrase did I use when confirming I had found the correct song?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 36,
+      "type": "event_detail",
+      "question": "During song selection, what specific song did I suggest to Shure for the next performance?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 37,
+      "type": "event_detail",
+      "question": "During the iron ring wrapping demonstration, what concern did Lucia directly ask me about?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 38,
+      "type": "event_detail",
+      "question": "During the beverage planning discussion, which specific item was erased from the blackboard after confirmation with Tasha and Lucia?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 39,
+      "type": "event_detail",
+      "question": "During the search for the air conditioner remote, what did Tasha mention about the remote?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 40,
+      "type": "event_detail",
+      "question": "During the pressed flower crafting session, what specific topic did I and the group joke about regarding potential sales?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 41,
+      "type": "event_detail",
+      "question": "With whom did I clarify the number of afternoon attendees?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 42,
+      "type": "event_detail",
+      "question": "During my bathroom visit, where did I place my glasses while freshening up?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 43,
+      "type": "event_detail",
+      "question": "During my discussion about travel with my mother, what specific destination example was given regarding bug-related issues?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 44,
+      "type": "event_detail",
+      "question": "During the suitcase closing process, what did Tasha inquire about?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 45,
+      "type": "event_detail",
+      "question": "Why did the group discuss changing beds?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 46,
+      "type": "multi_event",
+      "question": "Which pair of activities both involved me interacting with others through conversation during the event?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 47,
+      "type": "multi_event",
+      "question": "Which of the following correctly lists multiple topics that I and Nicous discussed during our conversation?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 48,
+      "type": "multi_event",
+      "question": "Which topic was discussed by me in conversations involving both Nicous and Shure during the session?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 16
+      }
+    },
+    {
+      "id": 49,
+      "type": "multi_event",
+      "question": "Which of the following accurately describes two events that occurred during the group conversation?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 50,
+      "type": "multi_event",
+      "question": "Which set of activities were all discussed by the group during the food preparation session?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 51,
+      "type": "multi_event",
+      "question": "During my video call, which of the following did I show to the caller?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 52,
+      "type": "multi_event",
+      "question": "Which sequence correctly describes my interactions while preparing vegetables for the barbecue?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 53,
+      "type": "multi_event",
+      "question": "Which sequence of interactions occurred when Shure played guitar and I engaged with him?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 54,
+      "type": "multi_event",
+      "question": "Which pair accurately describes two distinct conversations I had during the crafting session?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 55,
+      "type": "multi_event",
+      "question": "Which two activities did I coordinate during the event that involved group discussions?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 56,
+      "type": "multi_event",
+      "question": "Which two relationships involving mixed signals did I discuss with Shure during our conversation?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 57,
+      "type": "multi_event",
+      "question": "Which of the following sets of events occurred during the crafting session?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 58,
+      "type": "multi_event",
+      "question": "Which sequence of events occurred during the group's discussion about technical setups?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 67
+      }
+    },
+    {
+      "id": 59,
+      "type": "multi_event",
+      "question": "Which of the following sets of interactions all occurred during my activities?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 60,
+      "type": "multi_event",
+      "question": "In what sequence did I participate in these conversational events during the recorded time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 61,
+      "type": "multi_event",
+      "question": "Which sequence accurately reflects the order of these conversational events during preparations?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 62,
+      "type": "multi_event",
+      "question": "Which group of people physically assisted me with the hole punching task during crafting?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 63,
+      "type": "multi_event",
+      "question": "Which sequence accurately describes interactive events during my and Shure's craft session?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 64,
+      "type": "multi_event",
+      "question": "Which of the following correctly lists two distinct conversational events I participated in?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 65,
+      "type": "multi_event",
+      "question": "Which combination of topics were ALL discussed during the group meal?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 66,
+      "type": "multi_event",
+      "question": "Which sequence accurately reflects my actions after initial discomfort, considering events that could involve potential communication?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 67,
+      "type": "multi_event",
+      "question": "Which pair of conversational events involving me occurred during this timeframe?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 68,
+      "type": "time_query",
+      "question": "When did the conversation about Shure's origins take place?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 69,
+      "type": "time_query",
+      "question": "At what specific time did the group assembly activity involving multiple participants occur?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 70,
+      "type": "time_query",
+      "question": "When did the described group meal event occur according to the record?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 71,
+      "type": "time_query",
+      "question": "At what time did the described group conversation and planning activities occur?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 72,
+      "type": "time_query",
+      "question": "During which time period did the supermarket checkout and initial group departure occur?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 73,
+      "type": "time_query",
+      "question": "At what time did the described conversational events occur?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 14
+      }
+    },
+    {
+      "id": 74,
+      "type": "time_query",
+      "question": "At what specific time did the group gathering take place?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 75,
+      "type": "time_query",
+      "question": "At what specific time was pizza ordering scheduled during the event?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 76,
+      "type": "time_query",
+      "question": "At what specific time did the group shopping event described in the log occur?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 77,
+      "type": "time_query",
+      "question": "During which time period did the group move goods from the table to the car?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 78,
+      "type": "time_query",
+      "question": "At what time did the group coordination for dessert preparation and item organization occur?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 79,
+      "type": "time_query",
+      "question": "At what specific time did the group gather in the living room to unpack and organize event materials?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 80,
+      "type": "time_query",
+      "question": "At what time did the group interaction involving Shure's repetition of '11' take place?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 81,
+      "type": "time_query",
+      "question": "At what time did I and Shure begin their collaborative craft-making session on DAY6?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 82,
+      "type": "time_query",
+      "question": "At what time did the group gather for the meal?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 83,
+      "type": "time_query",
+      "question": "At what time did the event described take place on DAY7?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 84,
+      "type": "time_query",
+      "question": "What was the specific time period for all the video chat interactions described in the record?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 85,
+      "type": "time_query",
+      "question": "At what time did the events described in the daily record take place?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 86,
+      "type": "single_event",
+      "question": "What activity did I initiate during the Earth Day planning session?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 19
+      }
+    },
+    {
+      "id": 87,
+      "type": "single_event",
+      "question": "What activity did I lead the group in after joining them in the kitchen for breakfast?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 88,
+      "type": "single_event",
+      "question": "What activity did I lead while the group was at the riverside?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 89,
+      "type": "single_event",
+      "question": "What activity did I initiate with Shure and Alice in the morning kitchen?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 90,
+      "type": "event_detail",
+      "question": "During the dance practice coordination, what song did the group finalize for their performance?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 91,
+      "type": "event_detail",
+      "question": "During the riverside activity, what specific topic related to artificial intelligence did I discuss with the group?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 92,
+      "type": "event_detail",
+      "question": "During the sticker hunt, who specifically emphasized not moving the cameras while searching for stickers?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 93,
+      "type": "multi_event",
+      "question": "Which pair of activities were both part of the group's dance preparations?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 94,
+      "type": "multi_event",
+      "question": "Which combination of activities did I engage in with others during the day?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 95,
+      "type": "multi_event",
+      "question": "Which sequence accurately describes the collaborative crafting activities I engaged in with Shure that involved music integration and conversation?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 96,
+      "type": "multi_event",
+      "question": "Which two activities involved me facilitating group coordination through discussions?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 97,
+      "type": "time_query",
+      "question": "According to the finalized event schedule, when was the main event set to begin?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 98,
+      "type": "single_event",
+      "question": "What was the group's primary activity during the initial kitchen coordination?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 99,
+      "type": "single_event",
+      "question": "What main meal was finalized for the event during the planning meeting?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 23
+      }
+    },
+    {
+      "id": 100,
+      "type": "single_event",
+      "question": "What activity did the group engage in after the meal concluded?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 101,
+      "type": "single_event",
+      "question": "What activity did I lead during the group gathering?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 102,
+      "type": "single_event",
+      "question": "What activity did I initiate with the group at the beginning of the session?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 103,
+      "type": "single_event",
+      "question": "What activity did the group engage in at the arcade?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 104,
+      "type": "single_event",
+      "question": "What did I confide to Shure during the event?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 105,
+      "type": "single_event",
+      "question": "During the initial kitchen setup, what collaborative activity did I and Shure engage in that involved discussing tool availability and retrieving forgotten items?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 106,
+      "type": "single_event",
+      "question": "During the group crafting session, what activity did I specifically guide Shure in?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 65
+      }
+    },
+    {
+      "id": 107,
+      "type": "single_event",
+      "question": "What collaborative activity did I initiate with Shure and others during the evening?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 108,
+      "type": "single_event",
+      "question": "What was the main activity during the collaborative crafting session with Shure and Lucia?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 109,
+      "type": "single_event",
+      "question": "What did I hand to Jake for verification during the package unpacking process?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 72
+      }
+    },
+    {
+      "id": 110,
+      "type": "single_event",
+      "question": "What was the primary topic discussed by me with Nicous, Jake, and Shure's girlfriend during the gathering?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 111,
+      "type": "single_event",
+      "question": "What activity did I and the group engage in after resolving logistical details?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 112,
+      "type": "single_event",
+      "question": "What topic did I discuss with Lucia and Jake during the meal?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 113,
+      "type": "single_event",
+      "question": "What task did I specifically request Lucia to prioritize?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 114,
+      "type": "single_event",
+      "question": "What topic did I discuss with Tasha during our outdoor interaction?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 115,
+      "type": "event_detail",
+      "question": "What did Lucia note as missing during the assembly discussions?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 116,
+      "type": "event_detail",
+      "question": "During the puppy interaction event, what specific breed was the caf\u00e9 proprietor's dog confirmed to be?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 117,
+      "type": "event_detail",
+      "question": "During the dance content exploration, how did I assist the group in making final decisions about dance routines?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 21
+      }
+    },
+    {
+      "id": 118,
+      "type": "event_detail",
+      "question": "What did Lucia and I review to ensure the dance moves were simple enough for the group?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 16
+      }
+    },
+    {
+      "id": 119,
+      "type": "event_detail",
+      "question": "What specific access code did I input to unlock the door after the group located the house?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 120,
+      "type": "event_detail",
+      "question": "Regarding the plan I discussed with Shure, what was the nature of the intended meeting?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 121,
+      "type": "event_detail",
+      "question": "During the discussion about ambiguous relationship behaviors, what specific example did I provide regarding the 'Beiyou guy'?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 122,
+      "type": "event_detail",
+      "question": "Which song was finalized as the primary opening choice during the collaborative rehearsal?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 24
+      }
+    },
+    {
+      "id": 123,
+      "type": "event_detail",
+      "question": "During the blackboard planning for Earth Day Q&A, which beverage was erased after the group reached a consensus?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 124,
+      "type": "event_detail",
+      "question": "What specific aspect did Nicous emphasize as the team's priority for the 'Super Transformation' project?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 125,
+      "type": "event_detail",
+      "question": "During the collaborative sticker hunt, what specific rule did Jake emphasize to the group during their conversation?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 126,
+      "type": "event_detail",
+      "question": "During the meal discussion about dessert preparation, what specific action did I take with Lucia and Jake?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 56
+      }
+    },
+    {
+      "id": 127,
+      "type": "event_detail",
+      "question": "During the coordinated expense calculations, what specific items were explicitly listed by Shure and Tasha as examples of shared expenses during the group discussion?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 128,
+      "type": "event_detail",
+      "question": "During the discussion about dismantling the house, what specific device did Shure and Jake debate regarding restoration needs?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 129,
+      "type": "event_detail",
+      "question": "What specific reason did I provide for feeling unwell during the living room discussion?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 56
+      }
+    },
+    {
+      "id": 130,
+      "type": "multi_event",
+      "question": "Which of the following sets of activities were completed by the group during the session on DAY2?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 131,
+      "type": "multi_event",
+      "question": "Which topics were covered in my group discussions involving multiple interactive events?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 132,
+      "type": "multi_event",
+      "question": "Which set of room themes were presented by group members during the collaborative planning session?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 18
+      }
+    },
+    {
+      "id": 133,
+      "type": "multi_event",
+      "question": "Which two decisions resulted from group discussions during the session?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 134,
+      "type": "multi_event",
+      "question": "Which pair of activities both involved me interacting with others during the gathering?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 135,
+      "type": "multi_event",
+      "question": "Which two activities both involved me and Shure during the session?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 136,
+      "type": "multi_event",
+      "question": "Which of the following accurately describes two distinct conversational topics covered between me and Nicous during the event?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 18
+      }
+    },
+    {
+      "id": 137,
+      "type": "multi_event",
+      "question": "Which of the following pairs includes one action I did before checkout and one action I did after checkout?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 138,
+      "type": "multi_event",
+      "question": "Which two conversational events involving others did I experience during the day?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 139,
+      "type": "multi_event",
+      "question": "Which pair of activities involved me coordinating with others during this time period?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 140,
+      "type": "time_query",
+      "question": "During what time period did the group clean and organize the room for the meal as described in the record?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 141,
+      "type": "time_query",
+      "question": "At what specific time did the entire gathering occur, which included product discussions, puppy interaction, and hotpot preparation coordination?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 142,
+      "type": "time_query",
+      "question": "At what time did the group discussions described in the passage occur?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 21
+      }
+    },
+    {
+      "id": 143,
+      "type": "time_query",
+      "question": "At what time did the group session on DAY2 begin?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 144,
+      "type": "time_query",
+      "question": "On what date did the group discuss thesis ghostwriting services and coordinate food delivery?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 145,
+      "type": "time_query",
+      "question": "At what time did the described events occur according to the daily record?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 146,
+      "type": "time_query",
+      "question": "At what time did the event involving crafting and group interactions begin on DAY4?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 147,
+      "type": "time_query",
+      "question": "When did the described interactions and activities take place?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 148,
+      "type": "time_query",
+      "question": "At what time did the described interactions take place?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 149,
+      "type": "time_query",
+      "question": "When did the described gathering with group discussions and planning take place?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 23
+      }
+    },
+    {
+      "id": 150,
+      "type": "time_query",
+      "question": "At what time period did the group discuss evening plans and cleanup while receiving Jake's guidance on unused items?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 151,
+      "type": "time_query",
+      "question": "At what specific time did the described group activities and conversations take place?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 152,
+      "type": "time_query",
+      "question": "When did the sequence of conversational events involving me occur?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "23590000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 16
+      }
+    }
+  ]
+}

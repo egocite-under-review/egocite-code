@@ -1,0 +1,432 @@
+{
+  "accuracy": 92.0,
+  "n": 25,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 33,
+      "type": "EntityLog",
+      "question": "Is the first time they experience server out of money?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "13142800"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 11,
+      "type": "EntityLog",
+      "question": "What capabilities did these glasses have for data collection?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17172900"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 32,
+      "type": "EntityLog",
+      "question": "Where did they get the figure of '3 bucks an hour' for server costs?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12323000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 41,
+      "type": "EntityLog",
+      "question": "What was the origin of this Q&A session they're conducting?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16144700"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 14,
+      "type": "EntityLog",
+      "question": "Had hotpot been discussed as a meal option earlier in the day?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17305900"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 8,
+      "type": "EntityLog",
+      "question": "How were strawberries mentioned earlier in the conversation?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13563400"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 10,
+      "type": "EntityLog",
+      "question": "Was there any plan involving the neighbors mentioned earlier?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14121600"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 12,
+      "type": "EntityLog",
+      "question": "How did the glasses handle the data they record, according to earlier explanations?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17202300"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 15,
+      "type": "EntityLog",
+      "question": "Was a barbecue part of the plans discussed earlier?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17422100"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 4,
+      "type": "EntityLog",
+      "question": "When was the questionnaire first mentioned in conversation?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20173200"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 23
+      }
+    },
+    {
+      "id": 18,
+      "type": "EntityLog",
+      "question": "What reason did the speaker give for needing to leave separately?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "183635600"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 19,
+      "type": "EntityLog",
+      "question": "What kind of data tracking technology was discussed earlier in the day?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "20564700"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 20,
+      "type": "EntityLog",
+      "question": "Was there an earlier discussion related to university studies or technical work?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21331700"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 21,
+      "type": "EntityLog",
+      "question": "Where did they get these eggs they're about to cook?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "10515400"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 23,
+      "type": "EntityLog",
+      "question": "What kind of bread are they planning to use for French toast?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "10572300"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 25,
+      "type": "EntityLog",
+      "question": "What food did they forget to eat the night before?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11345000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 29,
+      "type": "EntityLog",
+      "question": "What's the story behind these 'EGO coins' they're using for bidding?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "22133000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 19
+      }
+    },
+    {
+      "id": 34,
+      "type": "EntityLog",
+      "question": "Why does the speaker suddenly want to eat a salted duck egg?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20433500"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 38,
+      "type": "EntityLog",
+      "question": "What is Lucia talking about that should be peeled off and stuck on walls?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12192900"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 39,
+      "type": "EntityLog",
+      "question": "Which thing is related to the value of the virtual currency they are talking about?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10314800"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 1,
+      "type": "EntityLog",
+      "question": "What task had the group just completed before discussing room decoration?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13000600"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 2,
+      "type": "EntityLog",
+      "question": "Who had brought the puzzle the group was working on?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13085100"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 3,
+      "type": "EntityLog",
+      "question": "Had anyone suggested coffee earlier as a way to stay awake?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13173400"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 5,
+      "type": "EntityLog",
+      "question": "What had the group decided about providing lunch for their planned event guests?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13354100"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 9,
+      "type": "EntityLog",
+      "question": "Was there an earlier discussion about needing equipment for making desserts?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14010900"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 25
+      }
+    }
+  ]
+}

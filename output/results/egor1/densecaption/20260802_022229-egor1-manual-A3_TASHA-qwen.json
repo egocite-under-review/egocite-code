@@ -1,0 +1,432 @@
+{
+  "accuracy": 56.00000000000001,
+  "n": 25,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 61,
+      "type": "Entity Log",
+      "question": "How much was the mango purchased for?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21082503"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 278,
+      "type": "Future Plan",
+      "question": "Which activity are we planning to do tomorrow?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22351515"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 18
+      }
+    },
+    {
+      "id": 979,
+      "type": "Future Plan",
+      "question": "Which of the following options is not what I plan to buy?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17203909"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 21,
+      "type": "Interpersonal Relationships",
+      "question": "Who was behind Alice the last time she was writing on the whiteboard?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "20291011"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 62,
+      "type": "Entity Log",
+      "question": "How much were the green grapes purchased for?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19110616"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 101,
+      "type": "Entity Log",
+      "question": "Who installed the battery in the electronic scale?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19564502"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 65
+      }
+    },
+    {
+      "id": 215,
+      "type": "Entity Log",
+      "question": "Where were the purple flowers on the table before?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17505703"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 252,
+      "type": "\u4e8b\u4ef6\u56de\u5fc6",
+      "question": "What was the last thing Katrina wrote?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "20564610"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 356,
+      "type": "Entity Log",
+      "question": "Which supermarket did we enter last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16391802"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 949,
+      "type": "\u4e8b\u4ef6\u56de\u5fc6",
+      "question": "What did I last bake in the oven?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18384616"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 1054,
+      "type": "Behavior Habits",
+      "question": "Who among us eats hot pot in a vinegar dish?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17565601"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 1109,
+      "type": "Future Plan",
+      "question": "How many ego coins will be on sale after that?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15050303"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 274,
+      "type": "Entity Log",
+      "question": "What did I take the last time I went upstairs?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22320819"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 75
+      }
+    },
+    {
+      "id": 459,
+      "type": "Entity Log",
+      "question": "What was photographed last time?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22454206"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 502,
+      "type": "Entity Log",
+      "question": "What were the chocolate chips used for before?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11281603"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 518,
+      "type": "Entity Log",
+      "question": "What did I find the last time I opened a package?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12471910"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 76
+      }
+    },
+    {
+      "id": 634,
+      "type": "Future Plan",
+      "question": "What fruit are we planning to buy?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16104514"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 827,
+      "type": "Future Plan",
+      "question": "What is Alice preparing to auction?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16504812"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 892,
+      "type": "Interpersonal Relationships",
+      "question": "How many friends did Alice invite to the party?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12081517"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 936,
+      "type": "\u4e8b\u4ef6\u56de\u5fc6",
+      "question": "What happened the last time Lucia went to see the dog?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16511702"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 972,
+      "type": "Future Plan",
+      "question": "What is the purpose of this puzzle at the party?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13241203"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 985,
+      "type": "Future Plan",
+      "question": "Is there anything I didn't buy at the grocery store this time that I need to buy later?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19204505"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 1101,
+      "type": "\u4e8b\u4ef6\u56de\u5fc6",
+      "question": "The last time I sat in a yard chair was because of what?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22010914"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 24
+      }
+    },
+    {
+      "id": 1119,
+      "type": "Interpersonal Relationships",
+      "question": "Where was the last time we took a picture together?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17202412"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 1132,
+      "type": "Future Plan",
+      "question": "What are our tasks today?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11442812"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    }
+  ]
+}

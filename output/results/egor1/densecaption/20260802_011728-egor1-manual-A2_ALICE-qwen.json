@@ -1,0 +1,432 @@
+{
+  "accuracy": 60.0,
+  "n": 25,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 397,
+      "type": "Event Recollection",
+      "question": "Who did I last see holding the eggbeater?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "19595014"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 619,
+      "type": "Event Memory",
+      "question": "Who was the last person to hold a Kashi yogurt?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11215307"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 278,
+      "type": "Event Recall",
+      "question": "The black coffee pot I'm holding in my hand. Who used it last time?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21005608"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 580,
+      "type": "Event Memory",
+      "question": "Where did we go on the last car ride?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21192311"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 22
+      }
+    },
+    {
+      "id": 920,
+      "type": "Event Memory",
+      "question": "When was the last time I opened the puzzle box?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "14390105"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 63,
+      "type": "Event Recall",
+      "question": "Who wiped the whiteboard earlier?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14024210"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 685,
+      "type": "Event Recollection",
+      "question": "What did I last use the black tape for?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15433815"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 1253,
+      "type": "Event Recollection",
+      "question": "Who is primarily responsible for cutting the stems after receiving the delivery?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12502120"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 1084,
+      "type": "Event Memory",
+      "question": "Where did I last place the black soft paper?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12481509"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 487,
+      "type": "Event Memory",
+      "question": "What was I doing the last time I pulled a garbage bag?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11314316"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 1016,
+      "type": "Event Memory",
+      "question": "How many times did I go out the main gate today?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "19314212"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 704,
+      "type": "Entity Log",
+      "question": "What did I last throw into the outdoor trash can?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16343905"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 1039,
+      "type": "Event Memory",
+      "question": "I am stepping into the kitchen now, what was I doing the last time I entered the kitchen?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20143205"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 79
+      }
+    },
+    {
+      "id": 1326,
+      "type": "Event Memory",
+      "question": "Why did Lucia choose this room of hers?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "15000419"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 22
+      }
+    },
+    {
+      "id": 1196,
+      "type": "Event Memory",
+      "question": "Who has ever been in a band?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "15000419"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 1203,
+      "type": "Event Memory",
+      "question": "Who was in the Charlotte's Troubles play in high school?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "15000419"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 281,
+      "type": "Event Recall",
+      "question": "What slogan does Lucia like?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21102304"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 1019,
+      "type": "Event Recollection",
+      "question": "What was Shure doing the last time he was holding the microphone?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "19562216"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 289,
+      "type": "Event Recall",
+      "question": "How many relationships has Tasha been in?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22115204"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 16
+      }
+    },
+    {
+      "id": 37,
+      "type": "Event Recall",
+      "question": "What were we doing the first time Jake showed us the timer?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12335307"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 1318,
+      "type": "Event Memory",
+      "question": "What am I going to do with my chair on the fifth night?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "15000419"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 750,
+      "type": "Event Recollection",
+      "question": "Who sat on the pony chair last time?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "19433514"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 3,
+      "type": "Entity Log",
+      "question": "The equipment Shure and Katrina are installing, where did they get these tools and materials from?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "11220610"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 660,
+      "type": "Event Recollection",
+      "question": "What were they doing the last time I ate something?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "12075919"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 1041,
+      "type": "Event Memory",
+      "question": "What song was Shure singing last time?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20184818"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 50
+      }
+    }
+  ]
+}

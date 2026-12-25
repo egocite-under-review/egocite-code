@@ -1,0 +1,8082 @@
+{
+  "accuracy": 65.26315789473685,
+  "n": 475,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 1,
+      "type": "EntityLog",
+      "question": "Who used the screwdriver first?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "11210217"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 65
+      }
+    },
+    {
+      "id": 2,
+      "type": "EntityLog",
+      "question": "Where was the black marker in Shure's hand before?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "11350000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 4,
+      "type": "RelationMap",
+      "question": "Who just helped Katrina put the flowers on the table",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "11430802"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 5,
+      "type": "EventRecall",
+      "question": "Katrina is now suggesting dancing, what other activities has she suggested before?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "11563003"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 11
+      }
+    },
+    {
+      "id": 6,
+      "type": "TaskMaster",
+      "question": "Who plans to grow flowers",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "11573606"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 7,
+      "type": "EntityLog",
+      "question": "Whose phone is on the table?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12023508"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 8,
+      "type": "TaskMaster",
+      "question": "What might we do next?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12101208"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 9,
+      "type": "RelationMap",
+      "question": "Who just helped Alice unpack and arrange the flowers",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12114204"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 10,
+      "type": "EntityLog",
+      "question": "Who was the first to write the meeting notes on the whiteboard in the meeting room?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12172718"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 12,
+      "type": "RelationMap",
+      "question": "When I handed out the charging cables just now, who had already started charging?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12331204"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 13,
+      "type": "EventRecall",
+      "question": "Now Lucia asks, \"What is this, is this a hedgehog?\" What were we discussing the last time she asked a question?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12351415"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 14,
+      "type": "EventRecall",
+      "question": "Who is missing compared to when we first started the puzzle?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12462716"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 64
+      }
+    },
+    {
+      "id": 15,
+      "type": "RelationMap",
+      "question": "While puzzling, who am I guiding to use the app on the phone",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12464604"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 63
+      }
+    },
+    {
+      "id": 16,
+      "type": "EntityLog",
+      "question": "Who was the first to move the puzzle board on the table?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "12512802"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 17,
+      "type": "HabitInsight",
+      "question": "Who wrote most of the words on the whiteboard?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13023208"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 18,
+      "type": "RelationMap",
+      "question": "Who joined us when Shure and I were setting up the rack?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13144919"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 19,
+      "type": "HabitInsight",
+      "question": "What do I usually do after getting close to the sports camera today?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13190414"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 20,
+      "type": "EventRecall",
+      "question": "We are currently discussing the details of the puzzle. When was this discussed before?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13220915"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 21
+      }
+    },
+    {
+      "id": 21,
+      "type": "HabitInsight",
+      "question": "Who always sits on that pony hair this morning",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13264205"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 22,
+      "type": "RelationMap",
+      "question": "Who did I just move the whiteboard to the wall with?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13293815"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 23,
+      "type": "EntityLog",
+      "question": "Who took out the tools on the table?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13371202"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 66
+      }
+    },
+    {
+      "id": 24,
+      "type": "TaskMaster",
+      "question": "What are the lunch options?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13420408"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 25,
+      "type": "EntityLog",
+      "question": "Who originally used the scissors in my hand?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13495310"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 26,
+      "type": "EventRecall",
+      "question": "Who has been assembling the shelf",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13541007"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 27,
+      "type": "EntityLog",
+      "question": "I put the pot aside, what was in the pot before?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13545803"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 28,
+      "type": "HabitInsight",
+      "question": "Who am I always busy with in the kitchen today",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13575015"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 67
+      }
+    },
+    {
+      "id": 29,
+      "type": "HabitInsight",
+      "question": "What does Tasha not like to eat?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14033816"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 30,
+      "type": "RelationMap",
+      "question": "Who was I mostly busy with in the kitchen today",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14041000"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 67
+      }
+    },
+    {
+      "id": 31,
+      "type": "EntityLog",
+      "question": "Who used the black signature pen last time?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14065514"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 32,
+      "type": "TaskMaster",
+      "question": "What are we planning to eat for lunch?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14085119"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 33,
+      "type": "EntityLog",
+      "question": "What app did I order the takeout in my hand?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "14153002"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 34,
+      "type": "TaskMaster",
+      "question": "What do we decide to eat for lunch?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "15473415"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 35,
+      "type": "EntityLog",
+      "question": "Who mentioned something related to durian before?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17200119"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 37,
+      "type": "HabitInsight",
+      "question": "What does Shure especially love to drink",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17274005"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 38,
+      "type": "TaskMaster",
+      "question": "What do Shure, Katrina, and Lucia mainly purchase",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17290415"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 40,
+      "type": "EventRecall",
+      "question": "Shure mentioned Tiramisu, when was the last time we discussed making Tiramisu?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17334205"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 56
+      }
+    },
+    {
+      "id": 41,
+      "type": "EventRecall",
+      "question": "When did we first mention having hot pot?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17395003"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 15
+      }
+    },
+    {
+      "id": 42,
+      "type": "TaskMaster",
+      "question": "What drinks are you planning to buy?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17463818"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 43,
+      "type": "TaskMaster",
+      "question": "Why is there no barbecue for dinner?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17473405"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 44,
+      "type": "TaskMaster",
+      "question": "What to eat for dinner?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17473405"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 45,
+      "type": "EntityLog",
+      "question": "When was the last time we talked about coffee?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17490108"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 15
+      }
+    },
+    {
+      "id": 46,
+      "type": "RelationMap",
+      "question": "Compared to our first photo at the supermarket, who is missing this time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "18084000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 47,
+      "type": "HabitInsight",
+      "question": "What food does Alice love to eat?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "18292400"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 18
+      }
+    },
+    {
+      "id": 48,
+      "type": "EventRecall",
+      "question": "What did we end up eating the last time we ordered takeout?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "18304214"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 22
+      }
+    },
+    {
+      "id": 49,
+      "type": "EventRecall",
+      "question": "What interesting topic did we discuss the last time we took the escalator?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "18353214"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 50,
+      "type": "HabitInsight",
+      "question": "What do I usually show everyone on my phone?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19025319"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 51,
+      "type": "RelationMap",
+      "question": "Who else was with us the last time we took the car?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19031518"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 16
+      }
+    },
+    {
+      "id": 52,
+      "type": "EventRecall",
+      "question": "To shop faster, how did we divide into groups?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19123618"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 53,
+      "type": "EntityLog",
+      "question": "Who bought the hot pot base on the table?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19154212"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 54,
+      "type": "EntityLog",
+      "question": "Who purchased the scallion in my hand?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19164710"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 55,
+      "type": "RelationMap",
+      "question": "Who among us hasn't eaten century eggs",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19375108"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 56,
+      "type": "RelationMap",
+      "question": "While I was cleaning the egg mixer, who joined in to help?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19375109"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 57,
+      "type": "HabitInsight",
+      "question": "Who chats with me the most when I'm cleaning in the kitchen?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19375111"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 58,
+      "type": "RelationMap",
+      "question": "Who are the member of ingredients group",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19375116"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 59,
+      "type": "EventRecall",
+      "question": "After Lucia said she wanted to buy some fruit, what fruit did Katrina mention?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19375117"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 60,
+      "type": "EventRecall",
+      "question": "Why did Tasha say not to eat freshly cut ones when I was looking at fruit?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19375118"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 61,
+      "type": "RelationMap",
+      "question": "Who joined in while me and Shure were setting up the shelf?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19405514"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 62,
+      "type": "RelationMap",
+      "question": "Besides me, Katrina, and Shure, who else joined in to set up the shelf?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19405517"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 64,
+      "type": "TaskMaster",
+      "question": "What items are still not bought?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 65,
+      "type": "TaskMaster",
+      "question": "We decided to buy how many boxes of green grapes",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 66,
+      "type": "TaskMaster",
+      "question": "Why do we want to buy sterile eggs",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 67,
+      "type": "EventRecall",
+      "question": "Why did the clerk not agree when we asked them to cut the pineapple?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 68,
+      "type": "EventRecall",
+      "question": "Why didn't we buy chestnut kernels",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 69,
+      "type": "HabitInsight",
+      "question": "During group discussions, who usually speaks the least?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 70,
+      "type": "EventRecall",
+      "question": "Why do we need to buy two boxes of green grapes?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 71,
+      "type": "TaskMaster",
+      "question": "What prize does Alice plan to give the participants",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 72,
+      "type": "TaskMaster",
+      "question": "What does Lucia plan to make on World Earth Day?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 73,
+      "type": "TaskMaster",
+      "question": "What materials does Tasha plan to use to make seed paper?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 74,
+      "type": "HabitInsight",
+      "question": "Among us, who often goes out wearing slippers",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19473415"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 75,
+      "type": "EventRecall",
+      "question": "Tasha is now saying she will wash the dishes, who washed the dishes last time",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19504507"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 76,
+      "type": "HabitInsight",
+      "question": "What am I usually doing on the second floor today?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "20321009"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 77,
+      "type": "RelationMap",
+      "question": "Who helps Alice look after the ring",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "20444009"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 78,
+      "type": "RelationMap",
+      "question": "Who helped Alice take off the bracelet",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "20444009"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 79,
+      "type": "RelationMap",
+      "question": "Previously, Alice couldn't open the can. Who helped Alice open the can?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "20444009"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 80,
+      "type": "EntityLog",
+      "question": "Who used the kitchen knife on the counter last time?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21365110"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 78
+      }
+    },
+    {
+      "id": 81,
+      "type": "RelationMap",
+      "question": "Who came to visit my room at noon",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21413605"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 82,
+      "type": "HabitInsight",
+      "question": "When I usually buy clothes, what type of clothing do I not purchase?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 23
+      }
+    },
+    {
+      "id": 83,
+      "type": "RelationMap",
+      "question": "when Tasha and Alice and I were buying fruit at the supermarket, who was mainly responsible for selecting the fruit",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 84,
+      "type": "RelationMap",
+      "question": "Who discussed sterile eggs with me while shopping at the supermarket",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 85,
+      "type": "HabitInsight",
+      "question": "Who usually frequents the vegetable market",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 24
+      }
+    },
+    {
+      "id": 86,
+      "type": "HabitInsight",
+      "question": "What do I always do when I go to the supermarket",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 87,
+      "type": "HabitInsight",
+      "question": "what beverages i rarely drink",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 19
+      }
+    },
+    {
+      "id": 88,
+      "type": "RelationMap",
+      "question": "When shopping at the supermarket on day1, who did I lose track of and took a long time to find?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 89,
+      "type": "HabitInsight",
+      "question": "What drinks do I usually not buy when shopping at the supermarket?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 90,
+      "type": "HabitInsight",
+      "question": "where is the place I will never go to",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 91,
+      "type": "HabitInsight",
+      "question": "Who is always the first to get off the car",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 92,
+      "type": "HabitInsight",
+      "question": "What do I usually use to control the computer when I use it?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 61
+      }
+    },
+    {
+      "id": 93,
+      "type": "RelationMap",
+      "question": "when Tasha and Alice and I entered the supermarket first, who were we waiting for",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 94,
+      "type": "RelationMap",
+      "question": "Whose hometown is close to mine",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 95,
+      "type": "TaskMaster",
+      "question": "What cuisine are we going to make on the last day?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21435319"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 96,
+      "type": "RelationMap",
+      "question": "Who took the group photo today?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21453418"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 97,
+      "type": "HabitInsight",
+      "question": "What does Alice not eat?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21462216"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 98,
+      "type": "HabitInsight",
+      "question": "Who usually writes the shopping list on the whiteboard?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21504104"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 99,
+      "type": "RelationMap",
+      "question": "Who helped Tasha spread cream on the cake?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21513017"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 67
+      }
+    },
+    {
+      "id": 100,
+      "type": "RelationMap",
+      "question": "when I was eating the cake, I accidentally dropped the strawberry on the ground. Who helped me pick it up and throw it in the trash can?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21563017"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 101,
+      "type": "TaskMaster",
+      "question": "What should I buy tomorrow",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21563017"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 22
+      }
+    },
+    {
+      "id": 102,
+      "type": "EntityLog",
+      "question": "In the morning, while we were chatting and discussing by the table on the first floor, what replaced the tripod?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "22052618"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 103,
+      "type": "EntityLog",
+      "question": "When was the last time items were taken from the refrigerator?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "10443918"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 104,
+      "type": "EntityLog",
+      "question": "When was the last time cherries were mentioned?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "10481211"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 105,
+      "type": "RelationMap",
+      "question": "When Katrina said the item was a bit heavy and she couldn't move it last night, who helped her move it?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "10573002"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 106,
+      "type": "HabitInsight",
+      "question": "What is my main responsibility when shopping in the supermarket?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "11073011"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 107,
+      "type": "EntityLog",
+      "question": "When was the last time I used the food delivery app to order food?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "11093104"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 108,
+      "type": "HabitInsight",
+      "question": "Who usually picks up the takeout from the delivery person?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "11141803"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 110,
+      "type": "RelationMap",
+      "question": "Who gave Tasha the power bank when she needed it yesterday?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "11215306"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 111,
+      "type": "EntityLog",
+      "question": "Where was the coffee in the bag purchased from?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "11412609"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 112,
+      "type": "EntityLog",
+      "question": "When did the video playing on Katrina's iPad start playing?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "11425413"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 113,
+      "type": "RelationMap",
+      "question": "Last night during the chat, I discovered whose glasses were turned off",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "12002750"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 115,
+      "type": "RelationMap",
+      "question": "Who was Tasha doing makeup for before me",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "12495016"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 116,
+      "type": "EventRecall",
+      "question": "What were we doing the last time I took something from Shure's hand?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "13032608"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 117,
+      "type": "HabitInsight",
+      "question": "What am I doing near the action camera today?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "13083218"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 118,
+      "type": "RelationMap",
+      "question": "Who was with me just now on the second floor to get the SD",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "13180419"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 56
+      }
+    },
+    {
+      "id": 119,
+      "type": "HabitInsight",
+      "question": "What do I usually do after picking up glasses that no one is wearing?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "13225715"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 67
+      }
+    },
+    {
+      "id": 120,
+      "type": "HabitInsight",
+      "question": "How do I usually buy plane tickets",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "13362818"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 24
+      }
+    },
+    {
+      "id": 121,
+      "type": "TaskMaster",
+      "question": "What activities do we have in the afternoon?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "13575618"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 122,
+      "type": "EventRecall",
+      "question": "The last time I took the item handed to me by Nicous, what were we doing?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "16144418"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 123,
+      "type": "EventRecall",
+      "question": "The last time I tried to install an SD card with Choiszt, what else did we discuss?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "16202506"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 124,
+      "type": "RelationMap",
+      "question": "Who just helped me look at Katrina's mobile software",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17035314"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 125,
+      "type": "TaskMaster",
+      "question": "What is the paper boxes will be used for in plan on the last day?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17105413"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 126,
+      "type": "RelationMap",
+      "question": "Which of the following people did not eat pancakes with us this morning",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17163914"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 67
+      }
+    },
+    {
+      "id": 127,
+      "type": "RelationMap",
+      "question": "Who was with me working in my room last time",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17262817"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 128,
+      "type": "RelationMap",
+      "question": "Who came in to find me while we were busy removing the computer's hard drive just now",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17344104"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 129,
+      "type": "EventRecall",
+      "question": "The last time I walked into the kitchen, what did I do there?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17391810"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 75
+      }
+    },
+    {
+      "id": 130,
+      "type": "EntityLog",
+      "question": "Where was the calibration board initially?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17434512"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 131,
+      "type": "EntityLog",
+      "question": "Who sat on the pony stool last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17452711"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 132,
+      "type": "EntityLog",
+      "question": "When was the meat bought?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "18085708"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 21
+      }
+    },
+    {
+      "id": 133,
+      "type": "EntityLog",
+      "question": "When was the baby cabbage bought?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "18113012"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 134,
+      "type": "EntityLog",
+      "question": "When was the hot pot base purchased?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "18121012"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 136,
+      "type": "HabitInsight",
+      "question": "What kind of sauce do Shure and I usually have with hot pot?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "18362012"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 137,
+      "type": "RelationMap",
+      "question": "Who helped me set up the second floor",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "18364503"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 138,
+      "type": "EntityLog",
+      "question": "Who used the dishwashing liquid I saw in the kitchen last time?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21032409"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 140,
+      "type": "HabitInsight",
+      "question": "What do I habitually use to wipe after washing kitchenware?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21290900"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 141,
+      "type": "EventRecall",
+      "question": "The last time I saw Lucia drawing, what did she draw?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21293615"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 61
+      }
+    },
+    {
+      "id": 142,
+      "type": "EventRecall",
+      "question": "In the afternoon, who was putting on makeup in the living room",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21303201"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 61
+      }
+    },
+    {
+      "id": 143,
+      "type": "RelationMap",
+      "question": "Who discussed the dance stage setup with me",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21303201"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 144,
+      "type": "RelationMap",
+      "question": "Who told me about having a toothache and bleeding a couple of days ago?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21303201"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 145,
+      "type": "RelationMap",
+      "question": "who changed the camera's SD card with me",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21303201"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 146,
+      "type": "RelationMap",
+      "question": "Who used the computer with me to upload data",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21303201"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 78
+      }
+    },
+    {
+      "id": 147,
+      "type": "TaskMaster",
+      "question": "What should I do next",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21360117"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 149,
+      "type": "TaskMaster",
+      "question": "What device should I use to scan the house",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21453309"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 150,
+      "type": "TaskMaster",
+      "question": "What are Shure and Katrina about to go out to do",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21480611"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 151,
+      "type": "RelationMap",
+      "question": "Who was discussing future plans with me on the whiteboard on the first floor in the evening?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21480611"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 152,
+      "type": "TaskMaster",
+      "question": "What are we doing tomorrow?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21480611"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 153,
+      "type": "TaskMaster",
+      "question": "Where do you plan to go for outdoor activities tomorrow?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21480611"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 154,
+      "type": "EntityLog",
+      "question": "Who used the microwave last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21482410"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 78
+      }
+    },
+    {
+      "id": 155,
+      "type": "RelationMap",
+      "question": "Tonight, who is playing the guitar next to me and Nicous",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21563610"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 157,
+      "type": "HabitInsight",
+      "question": "What hairstyle does Tasha like to do?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22110507"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 158,
+      "type": "HabitInsight",
+      "question": "What kind of music does Lucia like to dance to?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22110508"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 159,
+      "type": "EntityLog",
+      "question": "When was the calibration board on the ground last used?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22112801"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 160,
+      "type": "RelationMap",
+      "question": "Who did I eat green grapes with in the kitchen today",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22444619"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 161,
+      "type": "EventRecall",
+      "question": "Lucia is now suggesting buying small pillows shaped like marine creatures. When was the last time she mentioned similar decorations?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22540707"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 162,
+      "type": "EntityLog",
+      "question": "What was the last thing I used the timer app on my phone for?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11324919"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 163,
+      "type": "EntityLog",
+      "question": "When was the last time the microwave in the kitchen was used?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11343703"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 164,
+      "type": "TaskMaster",
+      "question": "What does Lucia need to buy for decorating her room?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11410802"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 165,
+      "type": "RelationMap",
+      "question": "Who helped me set up the table?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11440812"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 71
+      }
+    },
+    {
+      "id": 166,
+      "type": "RelationMap",
+      "question": "Who is missing from today's event compared to yesterday's dance?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11444716"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 167,
+      "type": "EntityLog",
+      "question": "Who put the water cup on the table?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11570511"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 168,
+      "type": "RelationMap",
+      "question": "Who put the takeout in the microwave the night before last?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11580956"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 169,
+      "type": "RelationMap",
+      "question": "Who handed me the gloves last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12012102"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 170,
+      "type": "RelationMap",
+      "question": "Who did I sit next to while eating last night?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12063116"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 171,
+      "type": "EventRecall",
+      "question": "What happened after the last time Tasha handed me something?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12083500"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 172,
+      "type": "TaskMaster",
+      "question": "What activities do we have in the afternoon?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12085702"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 173,
+      "type": "EntityLog",
+      "question": "What drinks were these disposable paper cups used for before?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12150207"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 174,
+      "type": "EntityLog",
+      "question": "What other styles were mentioned the last time we discussed decoration styles?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12205419"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 175,
+      "type": "TaskMaster",
+      "question": "What are we planning to do outdoors?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "14501909"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 26
+      }
+    },
+    {
+      "id": 176,
+      "type": "HabitInsight",
+      "question": "What brand of mineral water does Shure not like to drink?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "14520101"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 177,
+      "type": "RelationMap",
+      "question": "While walking earlier, who was I chatting with about dancing?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "14573516"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 178,
+      "type": "EventRecall",
+      "question": "Alice mentioned whether AI can understand why we take this path, when was the AI topic mentioned before?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "15085205"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 179,
+      "type": "TaskMaster",
+      "question": "What should we do next?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "15370702"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 180,
+      "type": "EventRecall",
+      "question": "Who borrowed the flower stick from the old man in the park?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "15541811"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 181,
+      "type": "EventRecall",
+      "question": "Who wore a hat while walking in the park?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "15582407"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 64
+      }
+    },
+    {
+      "id": 182,
+      "type": "RelationMap",
+      "question": "Who was I watching Shure play the drums with just now?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16012707"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 183,
+      "type": "EventRecall",
+      "question": "This time I returned to the claw machine, what happened the last time I was at the claw machine?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16133517"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 184,
+      "type": "EntityLog",
+      "question": "When was the doll in Katrina's hand grabbed from the claw machine?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16152902"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 185,
+      "type": "EventRecall",
+      "question": "I put down the box and bottle in my hand, where did I get the bottle?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16170709"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 186,
+      "type": "RelationMap",
+      "question": "Who did I play games with today",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16172213"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 187,
+      "type": "EventRecall",
+      "question": "Now Tasha and I are clapping hands in the arcade, what happened the last time we played games together?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16202750"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 188,
+      "type": "RelationMap",
+      "question": "Who was I playing bowling with last time?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16265010"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 189,
+      "type": "EventRecall",
+      "question": "How many types of games did I play in arcade?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16300012"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 190,
+      "type": "RelationMap",
+      "question": "Who among us didn't play video bowling just now?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16311619"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 191,
+      "type": "TaskMaster",
+      "question": "Where does Katrina plan to go when she arrives at the mall",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16314617"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 192,
+      "type": "HabitInsight",
+      "question": "Who usually pays when going out today?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16371300"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 193,
+      "type": "EntityLog",
+      "question": "When was the last time you stood on the escalator?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16381803"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 194,
+      "type": "TaskMaster",
+      "question": "Which tool was not purchased last time in this shopping plan?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16384310"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 195,
+      "type": "EventRecall",
+      "question": "Where was I the last time I pushed a cart with a friend?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16385009"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 196,
+      "type": "TaskMaster",
+      "question": "What ingredients do we need to buy?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16393510"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 197,
+      "type": "RelationMap",
+      "question": "Who was with me the last time I bought eggs?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16441510"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 199,
+      "type": "RelationMap",
+      "question": "Who was I with the last time I went to the supermarket to look at fruit?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16495116"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 19
+      }
+    },
+    {
+      "id": 200,
+      "type": "EntityLog",
+      "question": "When was the last time I saw durian?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16504019"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 24
+      }
+    },
+    {
+      "id": 201,
+      "type": "RelationMap",
+      "question": "Who else was nearby when I was chatting with Tasha in the seafood section last time?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16524710"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 202,
+      "type": "RelationMap",
+      "question": "Who was next to me the last time I was throwing away trash?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17040010"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 203,
+      "type": "EventRecall",
+      "question": "Now we stopped in front of the fruit stall, what did we buy the last time we stopped at the fruit stall?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17060101"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 71
+      }
+    },
+    {
+      "id": 204,
+      "type": "EventRecall",
+      "question": "Now we are standing in front of the supermarket checkout, what happened the last time we checked out at the supermarket?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17080008"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 205,
+      "type": "EventRecall",
+      "question": "Now Tasha and Katrina are using their phones to scan a code, what were we going to do the last time I used my phone to scan a code?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17081711"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 206,
+      "type": "HabitInsight",
+      "question": "Why did Tasha check out both times at the supermarket",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17113302"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 207,
+      "type": "EventRecall",
+      "question": "The last time I walked in the mall hallway with Lucia and Alice, what were we discussing?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17160811"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 208,
+      "type": "EntityLog",
+      "question": "Who bought the egg we are looking for?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "17272609"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 209,
+      "type": "EntityLog",
+      "question": "Where did the plastic bag in Katrina's hand come from?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18054408"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 210,
+      "type": "RelationMap",
+      "question": "Who joined us on the way home from shopping this time compared to last time?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18064710"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 211,
+      "type": "RelationMap",
+      "question": "Who entered the password at the door last time?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18072210"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 73
+      }
+    },
+    {
+      "id": 212,
+      "type": "TaskMaster",
+      "question": "What should I do after we finish packing?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18074713"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 213,
+      "type": "TaskMaster",
+      "question": "We went shopping at the supermarket after Violet left. When does she plan to return?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18092617"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 19
+      }
+    },
+    {
+      "id": 214,
+      "type": "RelationMap",
+      "question": "Who was working with me in the room last time",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18194009"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 215,
+      "type": "TaskMaster",
+      "question": "What is Shure going to do tonight?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "19362202"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 216,
+      "type": "EventRecall",
+      "question": "Now that I am sitting on the sofa, what was I doing the last time I sat on this sofa?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "19511807"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 217,
+      "type": "TaskMaster",
+      "question": "What task does Tasha have tonight?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "19582402"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 26
+      }
+    },
+    {
+      "id": 218,
+      "type": "EntityLog",
+      "question": "Who bought the vegetables on the table, and when were they bought?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "20203705"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 219,
+      "type": "RelationMap",
+      "question": "Compared to yesterday, who hasn't participated in making desserts today?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "20254607"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 220,
+      "type": "EntityLog",
+      "question": "When was the sugar on the table used before?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "20262014"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 221,
+      "type": "HabitInsight",
+      "question": "What mineral water does Shure like to drink?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "20264321"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 222,
+      "type": "HabitInsight",
+      "question": "What does Alice not like to eat?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "20352804"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 223,
+      "type": "EntityLog",
+      "question": "Who placed these baking utensils on the table?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "20474007"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 224,
+      "type": "RelationMap",
+      "question": "Who helped Shure last time he lit the fire?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "20490702"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 225,
+      "type": "TaskMaster",
+      "question": "What do we plan to do with the mangoes",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21012656"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 16
+      }
+    },
+    {
+      "id": 226,
+      "type": "EntityLog",
+      "question": "Who used the knife last before me?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21035119"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 227,
+      "type": "EntityLog",
+      "question": "Who was the last person to use the small white microwave on the first floor?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21042203"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 228,
+      "type": "HabitInsight",
+      "question": "What does Shure usually do when mentioning prices?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21042903"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 15
+      }
+    },
+    {
+      "id": 229,
+      "type": "TaskMaster",
+      "question": "What drink combination can we try at this gathering?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21223302"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 230,
+      "type": "EventRecall",
+      "question": "Now I'm taking a picture of Alice, who was the last person I photographed with my phone?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21253614"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 231,
+      "type": "EventRecall",
+      "question": "What other ingredients did I prepare the last time I was chopping vegetables in the kitchen?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21363410"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 232,
+      "type": "EventRecall",
+      "question": "Now I am cutting fruit in the kitchen, what did I do after the last time I cut fruit in the kitchen?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21423811"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 233,
+      "type": "EntityLog",
+      "question": "When was the piping bag last used?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21461302"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 234,
+      "type": "RelationMap",
+      "question": "When in the arcade, who watched Lucia play the rhythm game",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21584204"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 235,
+      "type": "EventRecall",
+      "question": "Who was responsible for making the cake on the evening",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21584204"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 236,
+      "type": "RelationMap",
+      "question": "On the evening, we are going to have a barbecue in the yard. Who did Lucia ask to help with the lighting?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21584204"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 66
+      }
+    },
+    {
+      "id": 237,
+      "type": "RelationMap",
+      "question": "Who helped Tasha and Lucia beat the eggs",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21584204"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 238,
+      "type": "RelationMap",
+      "question": "Who gave us the disposable gloves when we were eating pizza on day3",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "21584204"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 239,
+      "type": "EntityLog",
+      "question": "Who placed the plate of strawberries next to the table?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22014017"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 240,
+      "type": "EventRecall",
+      "question": "Now I am walking towards the kitchen with a plate of fruit, what was the reason I went to the kitchen last time?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22141804"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 241,
+      "type": "EntityLog",
+      "question": "When did these foods start baking?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22232118"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 242,
+      "type": "EventRecall",
+      "question": "The last time I laughed so hard, what was it about?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22334815"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 243,
+      "type": "EntityLog",
+      "question": "What was I washing with the faucet last time?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22364211"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 244,
+      "type": "RelationMap",
+      "question": "Last time when Tasha, Lucia and I made a cake, who else joined?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22412702"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 245,
+      "type": "EntityLog",
+      "question": "How many times did I protect the fire seed?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22483306"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 246,
+      "type": "EventRecall",
+      "question": "Who is missing from tonight's dinner compared to the morning's game activity?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22491419"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 247,
+      "type": "EventRecall",
+      "question": "Now that I have opened the door, what was I going to do the last time I opened this door?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "10512005"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 248,
+      "type": "EntityLog",
+      "question": "When was the last time I received a delivery?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "10515812"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 249,
+      "type": "HabitInsight",
+      "question": "What app do I usually use to shop",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "10520014"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 250,
+      "type": "HabitInsight",
+      "question": "What app do I usually use to shop",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "10520014"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 252,
+      "type": "TaskMaster",
+      "question": "What are Katrina's plans for today?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11021100"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 253,
+      "type": "TaskMaster",
+      "question": "What activities are there this morning?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11061500"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 254,
+      "type": "TaskMaster",
+      "question": "What does Tasha need to buy to decorate the room?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11145407"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 255,
+      "type": "TaskMaster",
+      "question": "What is Katrina planning to buy tomorrow",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11240015"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 26
+      }
+    },
+    {
+      "id": 256,
+      "type": "RelationMap",
+      "question": "On the first day, who did Tasha ask to bring her a cup?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11270750"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 257,
+      "type": "EntityLog",
+      "question": "Who placed the cup on the table before Tasha picked it up?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11334014"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 258,
+      "type": "EventRecall",
+      "question": "When were the oysters bought?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11345902"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 259,
+      "type": "RelationMap",
+      "question": "Who else joined when Tasha and I had breakfast last time?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11355317"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 260,
+      "type": "EventRecall",
+      "question": "What did I take out the last time I opened the fridge?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11365009"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 65
+      }
+    },
+    {
+      "id": 261,
+      "type": "EntityLog",
+      "question": "When were the boiled eggs on the dining table bought?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11380802"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 262,
+      "type": "EventRecall",
+      "question": "What were my friends doing around me the last time I took food from the dining table?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11380802"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 65
+      }
+    },
+    {
+      "id": 263,
+      "type": "RelationMap",
+      "question": "Who navigated and led us all to Hema Fresh?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11381500"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 264,
+      "type": "EventRecall",
+      "question": "The last time I discussed weekend plans with Katrina, what else did we talk about?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11505616"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 23
+      }
+    },
+    {
+      "id": 265,
+      "type": "RelationMap",
+      "question": "Who joined Tasha and me when we were cleaning up the trash?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11515607"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 266,
+      "type": "HabitInsight",
+      "question": "What do I often check on my phone in the morning?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11544814"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 65
+      }
+    },
+    {
+      "id": 267,
+      "type": "TaskMaster",
+      "question": "What activities can we hold in Shure's room?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "11581510"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 268,
+      "type": "TaskMaster",
+      "question": "What are we planning to eat for lunch today?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12111410"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 269,
+      "type": "RelationMap",
+      "question": "Who was with me the last time I assembled something?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12255300"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 270,
+      "type": "RelationMap",
+      "question": "Who am I with when cleaning up food waste",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12271312"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 271,
+      "type": "EventRecall",
+      "question": "What task were we doing the last time screws were mentioned?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12283911"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 272,
+      "type": "EntityLog",
+      "question": "Where did I get the screwdriver in my hand?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12344100"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 273,
+      "type": "TaskMaster",
+      "question": "What do I plan to do this afternoon?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12381107"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 274,
+      "type": "EntityLog",
+      "question": "When was the last time I used a power bank?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12434309"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 275,
+      "type": "RelationMap",
+      "question": "Who was next to me the last time I made coffee?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12435200"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 276,
+      "type": "HabitInsight",
+      "question": "Who was next to me the last time I made coffee?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12435200"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 79
+      }
+    },
+    {
+      "id": 277,
+      "type": "EventRecall",
+      "question": "Now that I received a call, what happened the last time I answered the phone?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12470801"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 278,
+      "type": "EventRecall",
+      "question": "Now that I walk into the alley, what was I doing the last time I walked into the alley?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12475108"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 280,
+      "type": "RelationMap",
+      "question": "Who was I chatting with in the yard just now",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "12543614"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 281,
+      "type": "EventRecall",
+      "question": "When was the last time I used the calibration board?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13061108"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 282,
+      "type": "RelationMap",
+      "question": "Who did I sit next to the last time I ate on the second floor",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13195112"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 283,
+      "type": "EntityLog",
+      "question": "Where was the bread found?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13240213"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 284,
+      "type": "EventRecall",
+      "question": "We clearly bought two bags of bread, why do we only see one bag?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13240213"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 285,
+      "type": "EntityLog",
+      "question": "When was the last time a movie was shown?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13272812"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 286,
+      "type": "RelationMap",
+      "question": "Who do I usually sit with during meals?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13285000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 287,
+      "type": "HabitInsight",
+      "question": "What doesn't Shure eat?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13334400"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 288,
+      "type": "HabitInsight",
+      "question": "Who eats dumplings without dipping in vinegar?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "13370700"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 66
+      }
+    },
+    {
+      "id": 289,
+      "type": "TaskMaster",
+      "question": "How do I plan to acquire clothes?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "14242219"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 290,
+      "type": "RelationMap",
+      "question": "Who was eating durian with me last time?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "15305818"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 291,
+      "type": "RelationMap",
+      "question": "Who played the game with Tasha last time?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "15473315"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 292,
+      "type": "RelationMap",
+      "question": "Now we are preparing to move the table, who helped me move it last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "15501405"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 293,
+      "type": "EntityLog",
+      "question": "What is the first ingredient in the shopping cart yesterday?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "16132300"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 294,
+      "type": "EntityLog",
+      "question": "When was the last time Lucia took a picture?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "16465813"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 295,
+      "type": "EventRecall",
+      "question": "Where were we the last time we discussed what to eat?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "16505918"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 296,
+      "type": "EventRecall",
+      "question": "Now Shure is playing the guitar, what was the environment like the last time I saw him playing the guitar?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17045506"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 297,
+      "type": "HabitInsight",
+      "question": "What type of music does Katrina like?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17102002"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 298,
+      "type": "TaskMaster",
+      "question": "What tasks does Lucia still need to complete?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17154715"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 299,
+      "type": "EntityLog",
+      "question": "When was the last time played guitar?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17224020"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 300,
+      "type": "TaskMaster",
+      "question": "What am I planning to do?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17345812"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 22
+      }
+    },
+    {
+      "id": 301,
+      "type": "EntityLog",
+      "question": "Before I took out the handle, when was the last time this knife was used?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17474500"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 302,
+      "type": "EntityLog",
+      "question": "Who was the last to use the kitchen oven?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17545816"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 56
+      }
+    },
+    {
+      "id": 303,
+      "type": "EntityLog",
+      "question": "What was the tablet used for last time?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "18012510"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 304,
+      "type": "EventRecall",
+      "question": "What was Lucia doing the last time Tasha took out what she baked from the oven?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "18024018"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 305,
+      "type": "EntityLog",
+      "question": "Who brought the wooden dessert stands on the table?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "18202212"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 64
+      }
+    },
+    {
+      "id": 306,
+      "type": "EntityLog",
+      "question": "The guitar is now with Nicous, who used the guitar first today?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "18213309"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 308,
+      "type": "RelationMap",
+      "question": "Who usually sings when Shure plays the guitar?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "18422500"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 309,
+      "type": "RelationMap",
+      "question": "On the first day, when Tasha found it too dark, who went to turn on the light?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "20470413"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 61
+      }
+    },
+    {
+      "id": 310,
+      "type": "EventRecall",
+      "question": "When was the last time Tasha took ingredients from the fridge?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21350806"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 311,
+      "type": "EventRecall",
+      "question": "When was the last time I cut a mango?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21355813"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 312,
+      "type": "EventRecall",
+      "question": "When was the last time we watched a movie?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21472012"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 313,
+      "type": "EventRecall",
+      "question": "Who was discussing reptile pets in the yard at noon today?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 18
+      }
+    },
+    {
+      "id": 314,
+      "type": "RelationMap",
+      "question": "Who discussed renting clothes with me at noon today?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 315,
+      "type": "RelationMap",
+      "question": "Before we went to see the dog, who went with me to the second floor to find Tasha?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 316,
+      "type": "HabitInsight",
+      "question": "Which shopping app do I usually not choose\uff1f",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 317,
+      "type": "RelationMap",
+      "question": "Shure noticed who didn't wash the electric mixer, and then who helped wash it\uff1f",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 318,
+      "type": "RelationMap",
+      "question": "Who was talking to me today while I was assembling the wooden crate in the yard?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 319,
+      "type": "RelationMap",
+      "question": "Who was discussing flying pets with me in the yard at noon\uff1f",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 65
+      }
+    },
+    {
+      "id": 320,
+      "type": "RelationMap",
+      "question": "Who helped me clean up the table after lunch today?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 321,
+      "type": "RelationMap",
+      "question": "when we went to the caf\u00e9 to play with the dog, the staff asked about the glasses we were wearing, who did the product introduction with her",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 322,
+      "type": "RelationMap",
+      "question": "After playing with the dog  and returning, who opened the door for Lucia and me when we knocked?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 78
+      }
+    },
+    {
+      "id": 323,
+      "type": "RelationMap",
+      "question": "Who did not participate when we went to see the dog on the afternoon?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 324,
+      "type": "RelationMap",
+      "question": "Who was pressing flowers together on today afternoon?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21563804"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 325,
+      "type": "EventRecall",
+      "question": "The last time I checked Lucia's wound, what were we discussing?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21565719"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 326,
+      "type": "EventRecall",
+      "question": "Why is the bread made by Shure delicious?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "22000103"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 327,
+      "type": "RelationMap",
+      "question": "Who usually picks up the takeout?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY4",
+        "time": "22042202"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 328,
+      "type": "EntityLog",
+      "question": "When was the last time Jay Chou was mentioned?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "22065502"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 329,
+      "type": "EventRecall",
+      "question": "This time we discussed the auction of this bottle of wine, what items were mentioned when we previously discussed auction-related content?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "22132019"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 330,
+      "type": "RelationMap",
+      "question": "What did Tasha say is the most needed task from me later?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "22242219"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 331,
+      "type": "RelationMap",
+      "question": "Who said my room was very cyber before",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11025618"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 332,
+      "type": "EntityLog",
+      "question": "What did I order the last time I used the Meituan Waimai APP?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11141207"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 334,
+      "type": "EventRecall",
+      "question": "When was the last time I plugged a cable into the power strip?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11464307"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 335,
+      "type": "EventRecall",
+      "question": "What is the milk used for?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11484717"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 336,
+      "type": "RelationMap",
+      "question": "Last time I had a meal with Nicous, who else was there?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "12150400"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 337,
+      "type": "EntityLog",
+      "question": "Who gave Tasha the AD calcium milk she is holding?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "12190913"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 26
+      }
+    },
+    {
+      "id": 338,
+      "type": "HabitInsight",
+      "question": "What do I usually do after finishing in the kitchen?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "12213913"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 63
+      }
+    },
+    {
+      "id": 339,
+      "type": "EntityLog",
+      "question": "Where was the AD calcium milk taken from?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "12260203"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 340,
+      "type": "HabitInsight",
+      "question": "What does Alice not like to eat?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "12583200"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 341,
+      "type": "TaskMaster",
+      "question": "What are we planning to do in the afternoon?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "13025517"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 22
+      }
+    },
+    {
+      "id": 342,
+      "type": "EventRecall",
+      "question": "What did Katrina draw the last time she was at the whiteboard?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15084501"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 343,
+      "type": "EntityLog",
+      "question": "When was the last time I used my phone to check the map?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15161210"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 344,
+      "type": "EntityLog",
+      "question": "Who made the dog in Lucia's hand?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15282905"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 345,
+      "type": "EventRecall",
+      "question": "Now I'm looking at the dog in Lucia's hand, when was the last time we discussed dogs?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15283415"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 12
+      }
+    },
+    {
+      "id": 346,
+      "type": "RelationMap",
+      "question": "When we go out shopping and take a taxi, who usually sits next to me?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15345000"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 347,
+      "type": "EntityLog",
+      "question": "When was the last time I used the shopping cart?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15524920"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 348,
+      "type": "TaskMaster",
+      "question": "What are we planning to buy?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15542204"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 349,
+      "type": "EventRecall",
+      "question": "Now I'm standing in front of the freezer looking at drinks, what did I see the last time I was in front of the freezer?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15553008"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 350,
+      "type": "EntityLog",
+      "question": "When was the first time Choiszt saw the Erguotou he picked up?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16025600"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 351,
+      "type": "EventRecall",
+      "question": "What were we doing the last time I noticed Katrina and Shure fell behind?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16043910"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 352,
+      "type": "RelationMap",
+      "question": "Who joined the shopping trip this time compared to last time?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16052304"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 353,
+      "type": "RelationMap",
+      "question": "Who is missing from this shopping trip compared to the last one?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16054304"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 18
+      }
+    },
+    {
+      "id": 354,
+      "type": "RelationMap",
+      "question": "Who was I with the last time I stood on the escalator in the supermarket?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16062618"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 356,
+      "type": "EntityLog",
+      "question": "When was the last time I bought fruit in the fruit area?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16081917"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 357,
+      "type": "HabitInsight",
+      "question": "Who do I usually shop with?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16103904"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 358,
+      "type": "RelationMap",
+      "question": "Who helped Alice find the preserved egg on the first day",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16110320"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 25
+      }
+    },
+    {
+      "id": 359,
+      "type": "EntityLog",
+      "question": "When was the last time we bought eggs?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16111303"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 360,
+      "type": "RelationMap",
+      "question": "Who was next to me the last time I was taste-testing something?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16145504"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 361,
+      "type": "RelationMap",
+      "question": "Who was I with the last time we shopped separately?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16241004"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 362,
+      "type": "EventRecall",
+      "question": "What did I put back on the shelf the last time I was at the supermarket?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16284717"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 363,
+      "type": "HabitInsight",
+      "question": "What does Lucia like to drink?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16292604"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 364,
+      "type": "EntityLog",
+      "question": "Who picked the drinks?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16325008"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 365,
+      "type": "HabitInsight",
+      "question": "What do I buy every time I shop?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16332904"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 366,
+      "type": "EntityLog",
+      "question": "When was the last time I used the ride-hailing app?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16383108"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 367,
+      "type": "EntityLog",
+      "question": "When did Jack take the drink in his hand?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16403411"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 368,
+      "type": "RelationMap",
+      "question": "Who else was in the car with Tasha and Lucia last time?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16414404"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 369,
+      "type": "HabitInsight",
+      "question": "How do we get home after shopping?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16414404"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 370,
+      "type": "RelationMap",
+      "question": "Who was next to me the last time I got in the car?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16415904"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 64
+      }
+    },
+    {
+      "id": 371,
+      "type": "TaskMaster",
+      "question": "What do we plan to eat today?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18025517"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 372,
+      "type": "EntityLog",
+      "question": "Who was washing dishes in the kitchen last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18044216"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 373,
+      "type": "EntityLog",
+      "question": "When was the red refrigerator last opened?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18045101"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 374,
+      "type": "EntityLog",
+      "question": "When was the last time the microwave in the kitchen was used?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18045716"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 375,
+      "type": "EntityLog",
+      "question": "Who bought the carton of eggs in the fridge?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18094007"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 376,
+      "type": "EntityLog",
+      "question": "Who used the whisk last?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18102701"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 377,
+      "type": "EntityLog",
+      "question": "When was the last time the grill in the yard was used?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18303001"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 12
+      }
+    },
+    {
+      "id": 378,
+      "type": "EntityLog",
+      "question": "When was the last time a package arrived that Alice was organizing?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18335013"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 379,
+      "type": "EntityLog",
+      "question": "Now Tasha suggested finding a container to put the eggs in and start baking. What did we bake in the oven last time?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18343902"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 380,
+      "type": "EntityLog",
+      "question": "When was the white microwave in the kitchen last used?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18353711"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 381,
+      "type": "EntityLog",
+      "question": "Where did Tasha buy the tart crust?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18393106"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 382,
+      "type": "EntityLog",
+      "question": "When was the last time these oven mitts were used?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18401702"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 384,
+      "type": "RelationMap",
+      "question": "Who usually helps Tasha when she makes desserts?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18433800"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 386,
+      "type": "TaskMaster",
+      "question": "How many bottles of Wangzai milk do we need?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "19025517"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 56
+      }
+    },
+    {
+      "id": 387,
+      "type": "EventRecall",
+      "question": "What was the environment like the last time Shure and Nicous sang?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "19401600"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 388,
+      "type": "EntityLog",
+      "question": "When was McDonald's first mentioned?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "19404009"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 15
+      }
+    },
+    {
+      "id": 389,
+      "type": "EntityLog",
+      "question": "Who used the tape and scissors on the table last time?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20052710"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 391,
+      "type": "RelationMap",
+      "question": "Who else was there when I had a meal with Lucia last time?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20175000"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 15
+      }
+    },
+    {
+      "id": 392,
+      "type": "EntityLog",
+      "question": "Who made the egg tart on the table?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20220710"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 393,
+      "type": "EventRecall",
+      "question": "The last time Choiszt was mixing cream, what were we preparing?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20233904"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 394,
+      "type": "EventRecall",
+      "question": "The last time I carefully placed a strawberry on a cake, what was the occasion?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20314505"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 395,
+      "type": "EntityLog",
+      "question": "When was the last time the mango was sliced?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20344008"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 396,
+      "type": "EventRecall",
+      "question": "What were we doing last time we discussed the air conditioning temperature?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20422213"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 397,
+      "type": "EventRecall",
+      "question": "Shure is dancing now, what were we doing the last time he danced?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025420"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 398,
+      "type": "EventRecall",
+      "question": "Now I'm helping Lucia cut the poster, what were we doing the last time I used scissors?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025422"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 399,
+      "type": "EventRecall",
+      "question": "What was I doing the last time I heard Choiszt play the guitar?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025423"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 68
+      }
+    },
+    {
+      "id": 400,
+      "type": "EventRecall",
+      "question": "Why did I say to push the cart backwards?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025517"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 401,
+      "type": "EventRecall",
+      "question": "Why did we put the durian back?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025517"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 402,
+      "type": "EventRecall",
+      "question": "What does Tasha want to drink?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025517"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 403,
+      "type": "HabitInsight",
+      "question": "Why doesn't Tasha eat stewed dishes?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025517"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 404,
+      "type": "RelationMap",
+      "question": "Who among us has drunk Douzhi?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025517"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 405,
+      "type": "TaskMaster",
+      "question": "What name does Alice plan to give her dog?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "21025517"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 406,
+      "type": "EntityLog",
+      "question": "When was the last time Shure drank coffee?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "09560702"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 407,
+      "type": "EntityLog",
+      "question": "When were the flowers in the vase on the table placed there?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "09562819"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 408,
+      "type": "TaskMaster",
+      "question": "What should be arranged in Alice's room?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10010305"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 19
+      }
+    },
+    {
+      "id": 409,
+      "type": "EntityLog",
+      "question": "When did I last pick up the takeout?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10022614"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 411,
+      "type": "EntityLog",
+      "question": "When was this bottle of cola drunk?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10040416"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 412,
+      "type": "EntityLog",
+      "question": "I saw the dishes piled up by the kitchen sink. When were these dishes last washed?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10042716"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 413,
+      "type": "EventRecall",
+      "question": "What was I going to do the last time I passed by the red refrigerator?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10045104"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 414,
+      "type": "EventRecall",
+      "question": "Under what circumstances did I last inquire about going to the hospital?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10091303"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 26
+      }
+    },
+    {
+      "id": 415,
+      "type": "EntityLog",
+      "question": "When was the last time these cooking tools and ingredients were used?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10171509"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 416,
+      "type": "EntityLog",
+      "question": "What was the oven last used to bake?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10244704"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 64
+      }
+    },
+    {
+      "id": 417,
+      "type": "EntityLog",
+      "question": "Who used the kitchen knife before Nicous?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10322302"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 63
+      }
+    },
+    {
+      "id": 418,
+      "type": "EntityLog",
+      "question": "When was the last time I went out wearing slippers?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10535313"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 61
+      }
+    },
+    {
+      "id": 419,
+      "type": "EventRecall",
+      "question": "What were we doing the last time I mentioned settling the bill?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11230918"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 420,
+      "type": "RelationMap",
+      "question": "Who is sitting with Alice and making gestures on the screen?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11293100"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 73
+      }
+    },
+    {
+      "id": 421,
+      "type": "EventRecall",
+      "question": "When was the last time we passed by the ancient archway?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11322818"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 61
+      }
+    },
+    {
+      "id": 422,
+      "type": "EntityLog",
+      "question": "When was the last time the fridge was opened?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12112206"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 423,
+      "type": "EventRecall",
+      "question": "The last time I went up to the second floor, what did I do?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12113515"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 424,
+      "type": "EntityLog",
+      "question": "Where is my data cable?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12164902"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 425,
+      "type": "EntityLog",
+      "question": "Who played the piano last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12191509"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 426,
+      "type": "EventRecall",
+      "question": "I am currently washing a water cup, what happened the last time I was cleaning something in the kitchen?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12233107"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 428,
+      "type": "EntityLog",
+      "question": "When was the last time the small lamp on the windowsill was used?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12561410"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 429,
+      "type": "EventRecall",
+      "question": "Now that I have opened the red refrigerator on the right side of the kitchen, what did I put in the last time I opened it?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "13001417"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 430,
+      "type": "EventRecall",
+      "question": "Now I am lying in bed, what was I doing the last time I used my laptop in bed?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "13091804"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 431,
+      "type": "EventRecall",
+      "question": "When was the last time I scanned the QR code with the action camera?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "15183401"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 432,
+      "type": "EventRecall",
+      "question": "I am now plugging in a power bank, what was the color of the power bank I used last time?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "15391118"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 433,
+      "type": "EventRecall",
+      "question": "Tasha is flipping the egg tart now, who helped her the last time she made egg tarts?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "15500917"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 434,
+      "type": "EventRecall",
+      "question": "Now that Lucia is busy in the kitchen, what were we preparing the last time she was busy there?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "15501601"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 435,
+      "type": "TaskMaster",
+      "question": "What might the first activity be?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16024108"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 33
+      }
+    },
+    {
+      "id": 436,
+      "type": "EntityLog",
+      "question": "What task was I handling the last time I used this laptop?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16220014"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 437,
+      "type": "EntityLog",
+      "question": "Who was the last person to use the keyboard in the second-floor living room?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16361102"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 438,
+      "type": "EntityLog",
+      "question": "When was the last time the microwave in the kitchen was used?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16384716"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 439,
+      "type": "TaskMaster",
+      "question": "What might Lucia auction?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16424504"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 69
+      }
+    },
+    {
+      "id": 440,
+      "type": "EntityLog",
+      "question": "Who made the Cardboard Puppy?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16430403"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 441,
+      "type": "EventRecall",
+      "question": "What activity was taking place in the room the last time I saw this whiteboard and projection screen?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17013612"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 442,
+      "type": "EventRecall",
+      "question": "Shure is now asking everyone if they have anything else to auction, what did he auction last time?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17074717"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 443,
+      "type": "EntityLog",
+      "question": "Who was the last person to use the computer on the table?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17083000"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 67
+      }
+    },
+    {
+      "id": 444,
+      "type": "EntityLog",
+      "question": "When was the last time the red refrigerator was opened?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17103117"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 445,
+      "type": "EventRecall",
+      "question": "When was the last time Alice made this puppy?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17170912"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 446,
+      "type": "EntityLog",
+      "question": "What was displayed on the computer screen in front of me the last time I ate fruit?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17205713"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 79
+      }
+    },
+    {
+      "id": 447,
+      "type": "EntityLog",
+      "question": "Whose keyboard is in the room?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "19234602"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 448,
+      "type": "RelationMap",
+      "question": "Shure is playing guitar, who else can play guitar?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "19494312"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 449,
+      "type": "EventRecall",
+      "question": "We are listening to Shure play and sing now, when was the last time we heard him play and sing?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "19494719"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 450,
+      "type": "EventRecall",
+      "question": "Why did Katrina ask us to help her punch holes?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20000508"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 451,
+      "type": "EventRecall",
+      "question": "Why doesn't Tasha pin the pictures in the room on the wall?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20000510"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 452,
+      "type": "EventRecall",
+      "question": "What did Tasha ask me to help her with?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20000511"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 454,
+      "type": "EventRecall",
+      "question": "Why didn't Lucia auction the jellyfish lamp?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20000513"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 455,
+      "type": "EventRecall",
+      "question": "When we were playing below, who didn't participate because they were sick?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20000514"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 456,
+      "type": "EventRecall",
+      "question": "Why did I go upstairs with Tasha to unplug the multi-socket?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20070150"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 457,
+      "type": "EventRecall",
+      "question": "When was the last time we discussed claw machines?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21011902"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 458,
+      "type": "RelationMap",
+      "question": "Who accompanied Tasha to pick up the package?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044818"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 459,
+      "type": "RelationMap",
+      "question": "Who was listening nearby when Choiszt was playing the piano?",
+      "pred": "B",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044820"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 460,
+      "type": "RelationMap",
+      "question": "Who was listening nearby when Choiszt was playing the piano?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044820"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 461,
+      "type": "RelationMap",
+      "question": "Who did I ask to go upstairs with me?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044821"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 70
+      }
+    },
+    {
+      "id": 462,
+      "type": "RelationMap",
+      "question": "Who did I ask Violet to call down?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044822"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 463,
+      "type": "RelationMap",
+      "question": "Who gave the gloves to her when Tasha said she needed them?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044823"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 62
+      }
+    },
+    {
+      "id": 465,
+      "type": "EventRecall",
+      "question": "Who introduced the product 'Cardboard Puppy' to everyone?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044825"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 466,
+      "type": "RelationMap",
+      "question": "When we were downstairs, who was upstairs?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "21044826"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 468,
+      "type": "HabitInsight",
+      "question": "What doesn't Alice like to eat?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22042506"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 469,
+      "type": "HabitInsight",
+      "question": "What does Tasha like to eat?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22042507"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 470,
+      "type": "HabitInsight",
+      "question": "What does Katrina like to eat?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22042508"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 19
+      }
+    },
+    {
+      "id": 471,
+      "type": "HabitInsight",
+      "question": "What flavor of porridge does Alice like?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22042509"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 472,
+      "type": "EventRecall",
+      "question": "How did Choiszt plan to punch holes when he helped with flower pressing?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22101419"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 50
+      }
+    },
+    {
+      "id": 473,
+      "type": "EventRecall",
+      "question": "Why do we conduct the QA activity first during the party?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22101420"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 474,
+      "type": "EventRecall",
+      "question": "What did we plan to do first while Lucia was getting ready to attend the party?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22101421"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 475,
+      "type": "EntityLog",
+      "question": "How many ego coins did Lucia's cardboard puppy finally sell for?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22101424"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 64
+      }
+    },
+    {
+      "id": 476,
+      "type": "EntityLog",
+      "question": "What is the purpose of ego coins?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22164902"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 477,
+      "type": "EntityLog",
+      "question": "How much is an ego coin worth in RMB?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22164902"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 478,
+      "type": "EventRecall",
+      "question": "What was the reward for the QA quiz?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22164902"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 479,
+      "type": "EntityLog",
+      "question": "What is the purpose of the glasses we wear?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22164902"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 17
+      }
+    },
+    {
+      "id": 480,
+      "type": "TaskMaster",
+      "question": "What does Nicous plan to perform?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22164902"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 481,
+      "type": "TaskMaster",
+      "question": "What song does Jack plan to sing?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "22164902"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 24
+      }
+    },
+    {
+      "id": 482,
+      "type": "EventRecall",
+      "question": "How many times has Shure played the guitar in total?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "11584212"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 483,
+      "type": "EventRecall",
+      "question": "What were we eating the last time I clinked glasses with Lucia?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12072007"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 57
+      }
+    },
+    {
+      "id": 484,
+      "type": "HabitInsight",
+      "question": "Where did we eat most often in the past seven days? How many times?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12081517"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 485,
+      "type": "HabitInsight",
+      "question": "Who fidgets with items the most during discussions?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12141402"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 74
+      }
+    },
+    {
+      "id": 486,
+      "type": "HabitInsight",
+      "question": "Who fidgets with items the most during discussions?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12141402"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 77
+      }
+    },
+    {
+      "id": 487,
+      "type": "EventRecall",
+      "question": "After Lucia accidentally stained her clothes, whose clothes also got stained?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12245713"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 58
+      }
+    },
+    {
+      "id": 488,
+      "type": "EventRecall",
+      "question": "During lunch today, who took a bottle of soda and asked if anyone wanted some?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12352501"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 66
+      }
+    },
+    {
+      "id": 489,
+      "type": "EntityLog",
+      "question": "When was the last time watermelons were mentioned?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "13524918"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 490,
+      "type": "RelationMap",
+      "question": "On the first day, when I was lifting the garbage bag, who helped me put the trash from the plate into the garbage bag?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "13533615"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 491,
+      "type": "EventRecall",
+      "question": "Lucia originally wanted to create several wallets, why did she give up later?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "14360018"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 492,
+      "type": "EventRecall",
+      "question": "Now I am washing cups in the kitchen, when was the last time I washed dishes in the kitchen?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "15051116"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 52
+      }
+    },
+    {
+      "id": 493,
+      "type": "EventRecall",
+      "question": "When was the last time I used my phone to scan the living room with 3D app?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "15132705"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 494,
+      "type": "EventRecall",
+      "question": "When was the last time we scratched lottery tickets?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "17350904"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 22
+      }
+    },
+    {
+      "id": 495,
+      "type": "EventRecall",
+      "question": "Why do I label the SD cards?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "17395355"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 496,
+      "type": "EventRecall",
+      "question": "What song did Shure suggest we sing together?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "18045007"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 23
+      }
+    },
+    {
+      "id": 497,
+      "type": "EventRecall",
+      "question": "When was the last time I paid via phone?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "18060700"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 498,
+      "type": "EventRecall",
+      "question": "Who spilled oil on their clothes during lunch?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "20153617"
+      },
+      "cap_hit": "N/A",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 55
+      }
+    },
+    {
+      "id": 499,
+      "type": "EventRecall",
+      "question": "Who discovered that our auctioned CP dog was not taken away yesterday?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY7",
+        "time": "20153617"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 500,
+      "type": "EventRecall",
+      "question": "Who suggested listening to JJ Lin's songs?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "20153617"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": null,
+        "raw_captions": 55
+      }
+    }
+  ]
+}

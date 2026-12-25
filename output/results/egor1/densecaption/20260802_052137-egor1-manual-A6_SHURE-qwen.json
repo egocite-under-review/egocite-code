@@ -1,0 +1,432 @@
+{
+  "accuracy": 72.0,
+  "n": 25,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 163,
+      "type": "Interpersonal Relationships",
+      "question": "What kind of sauce do Jake and I usually have with hot pot?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "18333116"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 892,
+      "type": "Future Plan",
+      "question": "When discussing Earth Day on the first day, what does Lucy plan to use as a subject for her jellyfish lamp?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16172103"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 378,
+      "type": "Event Recall",
+      "question": "Who proposed the plan for pressed flowers?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "16202401"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 931,
+      "type": "Behavior Habits",
+      "question": "Who does Pinky love to listen to?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17181019"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 932,
+      "type": "Future Plan",
+      "question": "How many people will I invite to the planned party event?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12205918"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 24,
+      "type": "Interpersonal Relationships",
+      "question": "Who was introducing us to jigsaw puzzles earlier when the three people at the table were still putting them together?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13171710"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 941,
+      "type": "Future Plan",
+      "question": "What did Alice prepare in advance for the planned party event?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "13171605"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 893,
+      "type": "Future Plan",
+      "question": "What do we plan to do with our pass data free time at party events?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12212505"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 448,
+      "type": "Entity Log",
+      "question": "What device did I use to play music last time?",
+      "pred": "A",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11263301"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 127,
+      "type": "Event Recollection",
+      "question": "The last time I adjusted the projector, what was it to display?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "16540403"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 960,
+      "type": "Future Plan",
+      "question": "Which mode of transportation will I use to come back after the May Day holiday?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17351912"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 896,
+      "type": "Future Plan",
+      "question": "Which way do I suggest to get ice?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "18195120"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 212,
+      "type": "Interpersonal Relationships",
+      "question": "Who was installing the shelf with me before?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12134016"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 616,
+      "type": "Entity Log",
+      "question": "Who lit the fire in the barbecue grill last time?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11495811"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 80
+      }
+    },
+    {
+      "id": 211,
+      "type": "Entity Log",
+      "question": "Who got the pizza for lunch upstairs?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "14513712"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 37
+      }
+    },
+    {
+      "id": 237,
+      "type": "Entity Log",
+      "question": "Where did Jake get the game tokens he gave me?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18032011"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 53
+      }
+    },
+    {
+      "id": 894,
+      "type": "Future Plan",
+      "question": "What might we have for dinner after the party according to our plans?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16395014"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 830,
+      "type": "Event Memory",
+      "question": "What event were we preparing for the last time we used a curtain to show the movie Charlotte's Troubles?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "20493111"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 54
+      }
+    },
+    {
+      "id": 868,
+      "type": "Event Memory",
+      "question": "When I arrived at the B&B, where did I put the food that needed to be heated and processed before my first lunch?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "12194211"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 78
+      }
+    },
+    {
+      "id": 122,
+      "type": "Event Recall",
+      "question": "I'm wringing out a rag right now, what did I use the rag for yesterday?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "16393805"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 20
+      }
+    },
+    {
+      "id": 767,
+      "type": "Interpersonal Relationships",
+      "question": "Who did I help down the stairs last time?",
+      "pred": "C",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17203910"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 72
+      }
+    },
+    {
+      "id": 412,
+      "type": "Event Recall",
+      "question": "Where was the last place I used the guitar?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "20420608"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 197,
+      "type": "Entity Log",
+      "question": "When was the last time I took off my bracelet?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11325019"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 661,
+      "type": "Entity Log",
+      "question": "Where was the keyboard placed before?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "15061106"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 45
+      }
+    },
+    {
+      "id": 263,
+      "type": "Future Plan",
+      "question": "What was the purpose of our last trip in the car?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22000609"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 27
+      }
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "accuracy": 76.0,
+  "n": 25,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 1,
+      "type": "EntityLog",
+      "question": "What's the story behind the jellyfish lamp they're talking about making?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12214500"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 14
+      }
+    },
+    {
+      "id": 5,
+      "type": "EntityLog",
+      "question": "When did they buy the blueberries they found in the fridge?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18093400"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 44
+      }
+    },
+    {
+      "id": 6,
+      "type": "EntityLog",
+      "question": "What were they planning to use the mangoes for?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "18102300"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 8,
+      "type": "EntityLog",
+      "question": "Where did they get the pink Champagne they're enjoying?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "22111900"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 47
+      }
+    },
+    {
+      "id": 10,
+      "type": "EntityLog",
+      "question": "What's the story behind the little dog craft they made?",
+      "pred": "B",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11362800"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 12,
+      "type": "EntityLog",
+      "question": "What were they planning to do with the pressed flowers?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11495600"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 17,
+      "type": "EntityLog",
+      "question": "What supplies did they originally plan to get for grilling?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15121400"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 3,
+      "type": "EntityLog",
+      "question": "Why are they particularly interested in buying chicken wings?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16394800"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 37,
+      "type": "EntityLog",
+      "question": "What made them complain about the B&B staff's attitude?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10385600"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 38,
+      "type": "EntityLog",
+      "question": "Why did Shure ask about the Shaanxi dialect?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10400400"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 51
+      }
+    },
+    {
+      "id": 39,
+      "type": "EntityLog",
+      "question": "Why were they always struggling to find scissors?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "10503800"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 40,
+      "type": "EntityLog",
+      "question": "What materials had I been waiting for?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11061000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 41
+      }
+    },
+    {
+      "id": 44,
+      "type": "EntityLog",
+      "question": "What had I said about my parents' preferences for keeping the house?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11212900"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 45,
+      "type": "EntityLog",
+      "question": "What flower activity had I been interested in trying?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11394800"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 10
+      }
+    },
+    {
+      "id": 47,
+      "type": "EntityLog",
+      "question": "What was the system they'd set up with the 'ego coins'?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "16150700"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 46
+      }
+    },
+    {
+      "id": 20,
+      "type": "EntityLog",
+      "question": "Why was Tasha separating egg whites from yolks so carefully?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19523900"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 21,
+      "type": "EntityLog",
+      "question": "What dessert were they planning to decorate with the piping bag?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "21342900"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 41,
+      "type": "EntityLog",
+      "question": "What previous conversation might have inspired Alice's plan to live in Dali?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "11074300"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 34,
+      "type": "EntityLog",
+      "question": "Where did the steak they were cooking come from?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "20105700"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 33,
+      "type": "EntityLog",
+      "question": "Had they encountered Huawei earlier in the day?",
+      "pred": "D",
+      "answer": "A",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "19455500"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 42
+      }
+    },
+    {
+      "id": 31,
+      "type": "EntityLog",
+      "question": "Had they mentioned buying a bird figurine before?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "18551800"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 28
+      }
+    },
+    {
+      "id": 28,
+      "type": "EntityLog",
+      "question": "Had they talked about douzhi before?",
+      "pred": "D",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "16281300"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 60
+      }
+    },
+    {
+      "id": 11,
+      "type": "EntityLog",
+      "question": "Why are they excited about the peonies blooming?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11425500"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 40
+      }
+    },
+    {
+      "id": 13,
+      "type": "EntityLog",
+      "question": "How long does it typically take for pressed flowers to be ready?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "11500600"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 46,
+      "type": "EntityLog",
+      "question": "What had they discussed before about playing piano?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY6",
+        "time": "12480900"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    }
+  ]
+}

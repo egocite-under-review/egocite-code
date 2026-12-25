@@ -1,0 +1,432 @@
+{
+  "accuracy": 64.0,
+  "n": 25,
+  "max_rounds": 5,
+  "results": [
+    {
+      "id": 1004,
+      "type": "TaskMaster",
+      "question": "Why was the dance we had previously planned to schedule on Day 6 canceled, and which is incorrect regarding the reason?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "21573907"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 501,
+      "type": "Entity Log",
+      "question": "What am I assembling the first time I assemble something?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY4",
+        "time": "17091712"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 59
+      }
+    },
+    {
+      "id": 951,
+      "type": "HabitInsight",
+      "question": "What kind of room did Shure say he didn't like?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "17503300"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 36
+      }
+    },
+    {
+      "id": 1026,
+      "type": "HabitInsight",
+      "question": "What am I used to taking to clean the dishes every time?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "21303613"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 73
+      }
+    },
+    {
+      "id": 1033,
+      "type": "HabitInsight",
+      "question": "Who mentioned that she only drinks plain yogurt?",
+      "pred": "B",
+      "answer": "B",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16584817"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 39
+      }
+    },
+    {
+      "id": 1095,
+      "type": "RelationMap",
+      "question": "Which ones of you and I were discussing Kapybara after lunch yesterday?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY7",
+        "time": "18075207"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 38
+      }
+    },
+    {
+      "id": 48,
+      "type": "Future Plan",
+      "question": "What other drinks are needed to mix with rum?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY1",
+        "time": "17324615"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 31
+      }
+    },
+    {
+      "id": 110,
+      "type": "Entity Log",
+      "question": "Who wrote the last word on the whiteboard?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "22003012"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 27
+      }
+    },
+    {
+      "id": 119,
+      "type": "Entity Log",
+      "question": "Who put the coffee in the bag last time?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "10521117"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 301,
+      "type": "Interpersonal Relationships",
+      "question": "Who did we want to perform a talent show last time?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "15015312"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 369,
+      "type": "Event Recollection",
+      "question": "When was the last time I used cling film?",
+      "pred": "C",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "19590503"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 206,
+      "type": "Entity Log",
+      "question": "What did I throw into the trash can last time?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY2",
+        "time": "17412900"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 49
+      }
+    },
+    {
+      "id": 245,
+      "type": "Future Plan",
+      "question": "What activities do we have after sweeping the room?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY2",
+        "time": "22305908"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 260,
+      "type": "Future Plan",
+      "question": "What activities can we hold in Shure's room?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "11335114"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 29
+      }
+    },
+    {
+      "id": 566,
+      "type": "Entity Log",
+      "question": "What did I last put in the microwave?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15014105"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 30
+      }
+    },
+    {
+      "id": 571,
+      "type": "Event Memory",
+      "question": "Who was eating strawberries last time?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15105113"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 66
+      }
+    },
+    {
+      "id": 576,
+      "type": "Entity Log",
+      "question": "Who purchased the limes?",
+      "pred": "C",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15131908"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 32
+      }
+    },
+    {
+      "id": 287,
+      "type": "Entity Log",
+      "question": "What's inside the gift box?",
+      "pred": "A",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12375515"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 34
+      }
+    },
+    {
+      "id": 318,
+      "type": "Entity Log",
+      "question": "Who buys the coins we use to play the game?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "16290501"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 48
+      }
+    },
+    {
+      "id": 919,
+      "type": "TaskMaster",
+      "question": "What else might I have to do later?",
+      "pred": "D",
+      "answer": "D",
+      "correct": true,
+      "query_time": {
+        "date": "DAY5",
+        "time": "19223000"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 26
+      }
+    },
+    {
+      "id": 959,
+      "type": "HabitInsight",
+      "question": "What are my favorite colors to use when decorating a room?",
+      "pred": "A",
+      "answer": "A",
+      "correct": true,
+      "query_time": {
+        "date": "DAY6",
+        "time": "14512407"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 12
+      }
+    },
+    {
+      "id": 981,
+      "type": "TaskMaster",
+      "question": "What are these flowers going to be used for?",
+      "pred": "A",
+      "answer": "B",
+      "correct": false,
+      "query_time": {
+        "date": "DAY1",
+        "time": "19224910"
+      },
+      "cap_hit": "MISS",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 0
+      }
+    },
+    {
+      "id": 988,
+      "type": "TaskMaster",
+      "question": "What am I going to do with my gloves on the first day?",
+      "pred": "C",
+      "answer": "C",
+      "correct": true,
+      "query_time": {
+        "date": "DAY3",
+        "time": "12012516"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    },
+    {
+      "id": 997,
+      "type": "TaskMaster",
+      "question": "What was I going to use a wisteria leaf for when I picked it on my last outing?",
+      "pred": "B",
+      "answer": "D",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "19000205"
+      },
+      "cap_hit": "NEAR",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 43
+      }
+    },
+    {
+      "id": 1005,
+      "type": "TaskMaster",
+      "question": "What role might Shure take on at the party event on Day 6?",
+      "pred": "D",
+      "answer": "C",
+      "correct": false,
+      "query_time": {
+        "date": "DAY5",
+        "time": "15113109"
+      },
+      "cap_hit": "HIT",
+      "retrieved_counts": {
+        "activities": 0,
+        "raw_captions": 35
+      }
+    }
+  ]
+}
